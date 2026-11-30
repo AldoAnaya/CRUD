@@ -51,14 +51,24 @@
   .sub{margin-top:6px;font-size:25px;letter-spacing:.06em;color:#bf9864;font-weight:300}
   .ed{z-index:3;position:absolute;left:0;right:0;bottom:36px;font-size:18px;letter-spacing:.34em;padding-left:.34em;color:#8f7146}
   .ed b{font-weight:500;color:#d9b278}
-  .details{margin:40px auto 0;width:760px}
-  .item{padding:24px 0;border-top:1px solid rgba(198,154,90,.35)}
-  .item:last-child{padding-bottom:0}
-  .lbl{font-size:19px;letter-spacing:.4em;padding-left:.4em;color:#b8915a;font-weight:400}
-  .val{margin-top:12px;font-size:40px;font-weight:300;letter-spacing:.02em;line-height:1.2;color:#f0dcae}
-  .val small{display:block;margin-top:6px;font-size:26px;letter-spacing:.04em;color:#bf9864}
-  .tr{margin-top:12px;font-size:27px;font-weight:300;line-height:1.45;color:#e6cf9f}
-  .tr b{font-weight:500;color:#f2cf7c;letter-spacing:.18em;font-size:21px;margin-right:.5em}
+  .details{
+    margin:38px auto 0;width:840px;padding:14px 44px;border-radius:30px;text-align:left;
+    background:linear-gradient(160deg,rgba(104,68,26,.55) 0%,rgba(46,29,12,.78) 55%,rgba(24,16,8,.9) 100%);
+    border:1px solid rgba(222,178,104,.45);
+    box-shadow:inset 0 1px 0 rgba(255,225,160,.22),0 24px 60px rgba(0,0,0,.55);
+  }
+  .item{display:flex;align-items:center;gap:30px;padding:24px 0;border-top:1px solid rgba(222,178,104,.22)}
+  .item:first-child{border-top:0}
+  .ico{flex:none;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+       border:1px solid rgba(222,178,104,.4);background:rgba(255,220,150,.06)}
+  .ico svg{width:30px;height:30px;fill:none;stroke:#e9c27a;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .ico svg .f{fill:#e9c27a;stroke:none}
+  .txt{flex:1}
+  .lbl{font-size:18px;letter-spacing:.4em;color:#c9a064;font-weight:400}
+  .val{margin-top:8px;font-size:38px;font-weight:300;letter-spacing:.02em;line-height:1.2;color:#f6e4b8}
+  .val small{display:block;margin-top:4px;font-size:25px;letter-spacing:.03em;color:#cfa86d}
+  .tr{margin-top:8px;font-size:25px;font-weight:300;line-height:1.4;color:#ecd7a8}
+  .tr b{font-weight:500;color:#f2cf7c;letter-spacing:.16em;font-size:19px;margin-right:.6em}
   .line{width:120px;height:1px;margin:18px auto 0;background:linear-gradient(90deg,transparent,#c69a5a,transparent)}
 </style>
 </head>
@@ -94,17 +104,20 @@
     <div class="sub">Una noche inolvidable de reconocimiento y celebración</div>
     <div class="details">
       <div class="item">
-        <div class="lbl">LUGAR</div>
-        <div class="val">Casa La Dolce Vita<small>Vereda Tominé de Blancos, Guatavita</small></div>
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></div>
+        <div class="txt"><div class="lbl">LUGAR</div>
+          <div class="val">Casa La Dolce Vita<small>Vereda Tominé de Blancos, Guatavita</small></div></div>
       </div>
       <div class="item">
-        <div class="lbl">HORA</div>
-        <div class="val">1:00 – 9:00 PM</div>
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <div class="txt"><div class="lbl">HORA</div>
+          <div class="val">1:00 – 9:00 PM</div></div>
       </div>
       <div class="item">
-        <div class="lbl">TRANSPORTE</div>
-        <div class="tr"><b>IDA</b>11:30 AM · sale de la oficina Intcomex Bogotá</div>
-        <div class="tr"><b>REGRESO</b>9:00 PM · llega a la oficina Intcomex</div>
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="14" rx="3"/><path d="M4 11h16M7.5 17.5V20M16.5 17.5V20"/><circle class="f" cx="8" cy="14.3" r="1"/><circle class="f" cx="16" cy="14.3" r="1"/></svg></div>
+        <div class="txt"><div class="lbl">TRANSPORTE</div>
+          <div class="tr"><b>IDA</b>11:30 AM · sale de la oficina Intcomex Bogotá</div>
+          <div class="tr"><b>REGRESO</b>9:00 PM · llega a la oficina Intcomex</div></div>
       </div>
     </div>
   </div>
